@@ -1,4 +1,4 @@
-from MovieRecommendation.AISemanticSearch.backend.services.embeddings import get_embeddings
+from embeddings import get_embeddings
 from vector_db import index
 from tmdb_fetch import get_many_movies
 
@@ -18,7 +18,8 @@ for movie in movies:
             "metadata": {
                 "title": movie["title"],
                 "overview": movie["overview"],
-                "genres": movie["genres"]
+                "genres": movie["genres"],
+                "poster_path": movie.get("poster_path")
             }
         }
     )

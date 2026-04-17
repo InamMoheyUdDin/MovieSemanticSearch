@@ -36,7 +36,8 @@ def handleUserQuery(request: UserQuery):
             "id": match["id"], 
             "title": match["metadata"]["title"],
             "overview": match["metadata"]["overview"],
-            "genres": match["metadata"].get("genres", [])
+            "genres": match["metadata"].get("genres", []),
+            "poster_path": match["metadata"].get("poster_path")
         })
 
     return {

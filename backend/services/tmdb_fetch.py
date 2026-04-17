@@ -28,7 +28,8 @@ def get_many_movies(pages=5):
                 "id": str(m["id"]),
                 "title": m["title"],
                 "overview": m["overview"],
-                "genres": [genres_map[g] for g in m["genre_ids"]]
+                "genres": [genres_map[g] for g in m["genre_ids"]],
+                "poster_path": m["poster_path"]
             })
 
     return all_movies

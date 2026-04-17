@@ -7,7 +7,7 @@ function Gallery(props) {
     }
 
     return (
-        <div>
+        <div className="gallery">
             {props.movies.map((movie, index) => (
                 <MovieCard key={movie.id} movie={movie} />
             ))}
